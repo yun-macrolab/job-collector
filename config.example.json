@@ -1,0 +1,59 @@
+{
+  "enable_network": false,
+  "user_agent": "job-collector/1.0",
+  "deadline_soon_days": 7,
+  "score_threshold": 1,
+  "weights": {
+    "industry": 1,
+    "role": 1,
+    "cert_risk": -1,
+    "deadline_soon": 1
+  },
+  "keywords": {
+    "exclude": [
+      "지원불가예시"
+    ],
+    "career_ok": [
+      "신입",
+      "경력무관"
+    ],
+    "career_block": [
+      "경력 필수"
+    ],
+    "industry": {},
+    "role": {
+      "개발": [
+        "개발"
+      ]
+    },
+    "cert_risk": []
+  },
+  "repeat_days": 30,
+  "inthiswork": {
+    "enabled": false,
+    "category": 0,
+    "tag": 0
+  },
+  "zighang": {
+    "enabled": false,
+    "delay_sec": 1,
+    "max_pages": 20,
+    "depth_twos_allow": []
+  },
+  "kofia": {
+    "enabled": false,
+    "delay_sec": 1,
+    "max_list_pages": 2
+  },
+  "korea": {
+    "enabled": false
+  },
+  "snu": {
+    "enabled": false
+  },
+  "yonsei": {
+    "enabled": false
+  },
+  "allow_private_cafe": false,
+  "private_cafe_chat_id": ""
+}
